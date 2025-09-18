@@ -1,0 +1,7 @@
+{
+  "name": "FirebaseIonic",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular"
+}
